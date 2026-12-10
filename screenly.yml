@@ -29,3 +29,13 @@ settings:
           - label: Production QA
             value: production-qa
         type: select
+  sentry_dsn:
+    type: secret
+    title: Sentry DSN
+    optional: true
+    is_global: true
+    help_text:
+      schema_version: 1
+      properties:
+        help_text: Enter your Sentry DSN to enable error tracking and monitoring.
+        type: string
